@@ -23,6 +23,18 @@ class CustomFooter extends HTMLElement {
                     display: flex;
                     flex-direction: column;
                 }
+                .footer-logo-wrapper {
+                    display: flex;
+                    align-items: center;
+                    gap: 0.75rem;
+                    margin-bottom: 1rem;
+                }
+                .footer-logo-img {
+                    width: 42px;
+                    height: 42px;
+                    object-fit: contain;
+                    flex-shrink: 0;
+                }
                 .footer-about h3,
                 .footer-links h3 {
                     font-weight: 600;
@@ -34,6 +46,12 @@ class CustomFooter extends HTMLElement {
                     display: flex;
                     align-items: baseline;
                     gap: 0.5rem;
+                }
+                .footer-about h3 {
+                    margin-bottom: 0;
+                }
+                .footer-links h3 {
+                    margin-bottom: 1rem;
                 }
                 .footer-about h3 svg,
                 .footer-about h3 i {
@@ -126,10 +144,12 @@ class CustomFooter extends HTMLElement {
             <footer>
                 <div class="container">
                     <div class="footer-about">
-                        <h3>
-                            <i data-feather="book-open"></i>
-                            EduHub
-                        </h3>
+                        <div class="footer-logo-wrapper">
+                            <img src="assets/images/logo.png" alt="EduHub Logo" class="footer-logo-img">
+                            <h3>
+                                EduHub
+                            </h3>
+                        </div>
                         <p>A digital learning platform by the National Library of the Philippines</p>
                     </div>
                     <div class="footer-links">

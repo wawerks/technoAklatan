@@ -55,6 +55,7 @@ class CustomResourceCard extends HTMLElement {
                 .card-button {
                     display: inline-flex;
                     align-items: center;
+                    justify-content: center;
                     gap: 0.5rem;
                     background-color: #003366;
                     color: white;
@@ -64,6 +65,7 @@ class CustomResourceCard extends HTMLElement {
                     text-decoration: none;
                     font-size: 0.9375rem;
                     min-height: 40px;
+                    box-sizing: border-box;
                 }
                 .card-button:hover, .card-button:focus {
                     background-color: #1A3DA8;
@@ -98,6 +100,8 @@ class CustomResourceCard extends HTMLElement {
                     .card-button {
                         padding: 0.625rem 1.25rem;
                         font-size: 0.875rem;
+                        width: 100%;
+                        display: flex;
                     }
                 }
 
@@ -132,6 +136,7 @@ class CustomResourceCard extends HTMLElement {
                         font-size: 0.8125rem;
                         min-height: 36px;
                         width: 100%;
+                        display: flex;
                         justify-content: center;
                     }
                 }
