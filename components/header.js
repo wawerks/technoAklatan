@@ -257,7 +257,7 @@ class CustomHeader extends HTMLElement {
             <header>
                 <div class="container">
                     <div class="header-top">
-                        <a href="/" aria-label="EduHub Nexus" class="logo">
+                        <a href="index.html" aria-label="EduHub Nexus" class="logo">
                             <img src="assets/images/logo.png" alt="EduHub Nexus Logo" class="logo-img">
                             <span>EduHub</span>
                         </a>
@@ -265,7 +265,7 @@ class CustomHeader extends HTMLElement {
                         <nav id="navbar">
                             <ul>
                                 <li>
-                                    <a href="/">
+                                    <a href="index.html">
                                         <span data-feather="home"></span>
                                         Home
                                     </a>
