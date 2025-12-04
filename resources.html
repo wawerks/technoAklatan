@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources | EduHub Nexus</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-light">
+    <!-- Header Component -->
+    <custom-header></custom-header>
+    
+    <main class="container py-4 py-md-5">
+        <!-- Page Header -->
+        <section class="mb-4 mb-md-5 text-center">
+            <h1 class="display-4 fw-bold text-primary mb-3 mb-md-4">Educational Resources</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 800px;">Browse our comprehensive collection of digital learning materials</p>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="mb-4">
+            <div class="d-flex flex-wrap gap-2 justify-content-center mb-4">
+                <button class="btn btn-primary px-3 px-md-4" data-filter="all">
+                    All Resources
+                </button>
+                <button class="btn btn-outline-secondary px-3 px-md-4" data-filter="module">
+                    E-Learning Modules
+                </button>
+                <button class="btn btn-outline-secondary px-3 px-md-4" data-filter="ebook">
+                    E-Books
+                </button>
+                <button class="btn btn-outline-secondary px-3 px-md-4" data-filter="video">
+                    Video Series
+                </button>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="mb-4 mb-md-5">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 col-lg-8">
+                    <custom-search></custom-search>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resource Grid -->
+        <section>
+            <div class="row g-3 g-md-4" id="resourceGrid">
+                <!-- Resource Cards -->
+                <div class="col-12 col-md-6 col-lg-4 resource-item" data-resource-type="module">
+                    <custom-resource-card 
+                        title="Philippine History Module"
+                        category="E-Learning Module"
+                        image="http://static.photos/education/640x360/1"
+                        alt="Philippine history textbook cover"
+                        description="Comprehensive module covering Philippine history from pre-colonial times to modern era. Includes interactive lessons, historical documents, and multimedia content."
+                        data-type="module">
+                    </custom-resource-card>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4 resource-item" data-resource-type="video">
+                    <custom-resource-card 
+                        title="Science Experiments"
+                        category="Video Series"
+                        image="http://static.photos/science/640x360/2"
+                        alt="Science experiment video thumbnail"
+                        description="Educational video series demonstrating various science experiments and concepts. Perfect for students and educators looking for hands-on learning experiences."
+                        data-type="video">
+                    </custom-resource-card>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4 resource-item" data-resource-type="ebook">
+                    <custom-resource-card 
+                        title="Filipino Literature"
+                        category="E-Book Collection"
+                        image="http://static.photos/books/640x360/3"
+                        alt="Filipino literature book cover"
+                        description="Collection of Filipino literary works including novels, poems, and short stories from renowned Filipino authors. Explore the rich literary heritage of the Philippines."
+                        data-type="ebook">
+                    </custom-resource-card>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 resource-item" data-resource-type="module">
+                    <custom-resource-card 
+                        title="Mathematics Fundamentals"
+                        category="E-Learning Module"
+                        image="http://static.photos/education/640x360/4"
+                        alt="Mathematics textbook"
+                        description="Basic to advanced mathematics concepts and problem-solving techniques. Covers algebra, geometry, calculus, and statistics with step-by-step explanations."
+                        data-type="module">
+                    </custom-resource-card>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 resource-item" data-resource-type="ebook">
+                    <custom-resource-card 
+                        title="Filipino Culture and Arts"
+                        category="E-Book Collection"
+                        image="http://static.photos/books/640x360/5"
+                        alt="Filipino culture book"
+                        description="Explore the rich cultural heritage and artistic traditions of the Philippines. Features traditional arts, music, dance, and contemporary Filipino culture."
+                        data-type="ebook">
+                    </custom-resource-card>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 resource-item" data-resource-type="video">
+                    <custom-resource-card 
+                        title="Language Learning Series"
+                        category="Video Series"
+                        image="http://static.photos/science/640x360/6"
+                        alt="Language learning video"
+                        description="Learn Filipino and other Philippine languages through interactive video lessons. Includes pronunciation guides, grammar lessons, and cultural context."
+                        data-type="video">
+                    </custom-resource-card>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Component -->
+    <custom-footer></custom-footer>
+
+    <!-- Component Scripts -->
+    <script src="components/header.js"></script>
+    <script src="components/search.js"></script>
+    <script src="components/resource-card.js"></script>
+    <script src="components/footer.js"></script>
+    
+    <script>
+        // Filter functionality
+        document.querySelectorAll('[data-filter]').forEach(button => {
+            button.addEventListener('click', function() {
+                const filter = this.getAttribute('data-filter');
+                
+                // Update button styles
+                document.querySelectorAll('[data-filter]').forEach(btn => {
+                    btn.className = 'btn btn-outline-secondary px-3 px-md-4';
+                });
+                this.className = 'btn btn-primary px-3 px-md-4';
+                
+                // Filter resources by hiding/showing the column wrappers
+                const resourceItems = document.querySelectorAll('.resource-item');
+                resourceItems.forEach(item => {
+                    const resourceType = item.getAttribute('data-resource-type');
+                    if (filter === 'all' || resourceType === filter) {
+                        item.style.display = '';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        feather.replace();
+    </script>
+</body>
+</html>
+

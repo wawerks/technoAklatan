@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechnoAklatan | EduHub Nexus</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#003366',
+                        secondary: '#D4A017',
+                        accent: '#1A3DA8',
+                        text: '#1A1A1A',
+                        bg: '#FFFFFF'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <custom-header></custom-header>
+    
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="mb-8 sm:mb-12 text-center px-4">
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-primary mb-3 sm:mb-4">TechnoAklatan</h1>
+            <p class="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">Digital resources and technological services from the National Library of the Philippines</p>
+        </section>
+
+        <!-- Services Grid -->
+        <section class="mb-8 sm:mb-12 px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary/10 p-3 rounded-full mr-4">
+                                <i data-feather="book" class="text-primary"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-primary">Digital Collections</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Access digitized books, manuscripts, and rare collections from the NLP archives.</p>
+                        <a href="#" class="text-primary font-medium flex items-center">
+                            Explore Collections
+                            <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary/10 p-3 rounded-full mr-4">
+                                <i data-feather="database" class="text-primary"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-primary">Online Databases</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Premium research databases and academic resources available for library members.</p>
+                        <a href="#" class="text-primary font-medium flex items-center">
+                            Access Databases
+                            <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary/10 p-3 rounded-full mr-4">
+                                <i data-feather="monitor" class="text-primary"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-primary">E-Learning Resources</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Interactive learning modules and educational content for all ages.</p>
+                        <a href="#" class="text-primary font-medium flex items-center">
+                            Start Learning
+                            <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary/10 p-3 rounded-full mr-4">
+                                <i data-feather="headphones" class="text-primary"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-primary">Audio-Visual Materials</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Streaming audio books, lectures, and cultural documentaries.</p>
+                        <a href="#" class="text-primary font-medium flex items-center">
+                            Browse Media
+                            <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary/10 p-3 rounded-full mr-4">
+                                <i data-feather="map" class="text-primary"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-primary">Virtual Exhibits</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Digital exhibitions showcasing Philippine heritage and history.</p>
+                        <a href="#" class="text-primary font-medium flex items-center">
+                            View Exhibits
+                            <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary/10 p-3 rounded-full mr-4">
+                                <i data-feather="users" class="text-primary"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-primary">Tech Training</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Workshops and training programs on digital literacy and research tools.</p>
+                        <a href="#" class="text-primary font-medium flex items-center">
+                            Learn More
+                            <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Access Section -->
+        <section class="bg-primary/5 rounded-xl p-4 sm:p-6 lg:p-8 mb-8 sm:mb-12 mx-4 sm:mx-0">
+            <h2 class="text-xl sm:text-2xl font-semibold text-primary mb-4 sm:mb-6">How to Access TechnoAklatan</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+                <a href="register.html" class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1 cursor-pointer block group">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary text-white p-3 rounded-full mr-4 group-hover:bg-accent transition-colors">
+                            <i data-feather="user-plus"></i>
+                        </div>
+                        <h3 class="text-lg font-medium text-primary group-hover:text-accent transition-colors">Register</h3>
+                    </div>
+                    <p class="text-gray-600">Create an account with the National Library of the Philippines to access digital resources.</p>
+                    <div class="mt-4 text-primary font-medium flex items-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        Get Started <i data-feather="arrow-right" class="ml-2" style="width: 16px; height: 16px;"></i>
+                    </div>
+                </a>
+                <a href="login.html" class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1 cursor-pointer block group">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary text-white p-3 rounded-full mr-4 group-hover:bg-accent transition-colors">
+                            <i data-feather="log-in"></i>
+                        </div>
+                        <h3 class="text-lg font-medium text-primary group-hover:text-accent transition-colors">Login</h3>
+                    </div>
+                    <p class="text-gray-600">Use your NLP membership credentials to login to the TechnoAklatan portal.</p>
+                    <div class="mt-4 text-primary font-medium flex items-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        Sign In <i data-feather="arrow-right" class="ml-2" style="width: 16px; height: 16px;"></i>
+                    </div>
+                </a>
+                <a href="resources.html" class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1 cursor-pointer block group">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary text-white p-3 rounded-full mr-4 group-hover:bg-accent transition-colors">
+                            <i data-feather="search"></i>
+                        </div>
+                        <h3 class="text-lg font-medium text-primary group-hover:text-accent transition-colors">Explore</h3>
+                    </div>
+                    <p class="text-gray-600">Browse and access the digital collections and services available.</p>
+                    <div class="mt-4 text-primary font-medium flex items-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        Browse Resources <i data-feather="arrow-right" class="ml-2" style="width: 16px; height: 16px;"></i>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
