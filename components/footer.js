@@ -128,7 +128,7 @@ class CustomFooter extends HTMLElement {
                     <div class="footer-about">
                         <h3>
                             <i data-feather="book-open"></i>
-                            EduHub Nexus
+                            EduHub
                         </h3>
                         <p>A digital learning platform by the National Library of the Philippines</p>
                     </div>

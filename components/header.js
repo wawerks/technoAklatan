@@ -257,8 +257,8 @@ class CustomHeader extends HTMLElement {
             <header>
                 <div class="container">
                     <div class="header-top">
-                        <a href="index.html" aria-label="EduHub Nexus" class="logo">
-                            <img src="assets/images/logo.png" alt="EduHub Nexus Logo" class="logo-img">
+                        <a href="index.html" aria-label="EduHub" class="logo">
+                            <img src="assets/images/logo.png" alt="EduHub Logo" class="logo-img">
                             <span>EduHub</span>
                         </a>
 
